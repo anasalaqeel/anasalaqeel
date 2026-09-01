@@ -1,5 +1,5 @@
 # 💫 About Me:
-👨🏻‍💻 I’m a Full Stack Developer<br>💪🏻 I’m a Personal Trainer<br>⚡Fast working freelancer<br>📱 CEO & Founder of Spogiode app<br>🌱Learn a new thing everyday<br>💬 Fell free to contact me for anything
+👨🏻‍💻 I’m a Full Stack Developer<br>💪🏻 I’m a Personal Trainer<br>⚡Fast working freelancer<br>📱 CEO & Founder of a bunch of apps<br>🌱Learn a new things everyday<br>💬 Fell free to contact me for anything
 
 
 ## 🌐 Socials:
